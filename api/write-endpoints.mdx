@@ -150,7 +150,7 @@ Body — `reward_id` plus `location_id`:
 | `location_id` | string (UUID) | required |
 
 <Note>
-  `short_code` is no longer accepted here. Redemption by typed code has been removed: in store, a customer redeems their own full card after tapping your NFC card or scanning a device QR at the counter. `shortCode` is still returned on reward objects and in webhook payloads as a human-readable reference for support — it just isn't a redemption input. A request sending only `short_code` now fails validation for a missing `reward_id`.
+  `short_code` is no longer accepted here. Redemption by typed code has been removed: in store, a customer redeems their own full card after tapping your NFC card, scanning a device QR, or scanning the staff terminal's QR at the counter. `shortCode` is still returned on reward objects and in webhook payloads as a human-readable reference for support — it just isn't a redemption input. A request sending only `short_code` now fails validation for a missing `reward_id`.
 </Note>
 
 ```json

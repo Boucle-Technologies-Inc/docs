@@ -7,7 +7,7 @@ description: "Mount an NFC tap card at your register so customers earn a stamp w
 An NFC station card sits at your counter next to (or instead of) your printed QR poster. A customer taps their phone against it and their stamp lands immediately — no camera, no staff approval step.
 
 <Info>
-  Every plan includes **2 free NFC tap cards per location**, shipped pre-programmed within 1–2 business days. You can request them yourself from the dashboard — see [Ordering cards](#ordering-cards) below.
+  NFC cards are an optional one-time purchase: the **Tap kit** is a wooden counter base and 2 pre-programmed cards for **\$59 CAD**, shipping within Canada included. It ships within 1–2 business days. See [Buying cards](#buying-cards) below.
 </Info>
 
 ## How a tap works
@@ -30,65 +30,41 @@ An NFC station card sits at your counter next to (or instead of) your printed QR
 
 ## Managing your cards
 
-From **In store → NFC cards**, a section lists every card enrolled at your location(s), lets you revoke a lost or damaged card, and request more.
+From **In store → NFC cards**, a section lists every card enrolled at your location(s), lets you revoke a lost or damaged card, and buy more.
 
 - **Revoke** takes effect immediately — a revoked card stops working on its next tap, so a lost card is dead the moment you say so. Whoever taps it sees **This card is no longer active** rather than a generic failed-tap message.
 - Cards are shipped **pre-programmed** by Ruffus; there's nothing for you to configure on the card itself.
 
-## Ordering cards
+## Buying cards
 
-The same panel handles both kinds of request, and only an **owner** can make one — it can spend money.
+The same panel sells the hardware, and only an **owner** can buy. Payment goes through Stripe Checkout, which asks for the shipping address.
 
 <CardGroup cols={2}>
-  <Card title="Cards you're still owed" icon="gift">
-    If your store has fewer than its included 2 cards, ask for the rest. **No charge.** The request goes straight into the fulfilment queue.
+  <Card title="Tap kit" icon="box">
+    A wooden counter base and 2 NFC cards. **\$59 CAD** one-time, shipping included. Offered when your store has room for 2 cards.
   </Card>
 
-  <Card title="Replacing a lost card" icon="rotate">
-    Name one of your own active cards and we'll send a replacement. **\$20 CAD**, charged up front to your card on file, because the original was loaned and hasn't come back.
+  <Card title="Spare card" icon="rotate">
+    One NFC card. **\$20 CAD** one-time, shipping included. Offered when your store has room for 1 more card.
   </Card>
 </CardGroup>
 
-<Note>
-  A **revoked** card still counts against what your store has been loaned. Revoking a card you lost doesn't earn you a free one — that's what the replacement request is for.
-</Note>
+Each store holds up to **2 active cards**. Lost a card? Revoke it first; that frees its slot, and the panel then offers a spare card.
 
 Two practical limits worth knowing before you click:
 
-- **One open batch at a time.** While a request is still being encoded or is in transit, the panel won't offer another. Once it's delivered, you can request again.
-- **A replacement needs a card on file.** It's the same card used for the NFC deposit; without one, the request is declined rather than queued.
+- **One open batch at a time.** While a shipment is still being encoded or is in transit, the panel won't offer another purchase.
+- **Right after paying**, the panel waits until the order is recorded before it offers anything else, so a second click can't buy twice.
 
-Encoding never moves — a card you request is programmed by Ruffus and arrives ready to tap, exactly like the first two.
+Every card is programmed by Ruffus and arrives ready to tap.
 
-## Returning cards
+## The hardware is yours
 
-Your NFC cards remain Ruffus property — they're loaned with your plan, not sold. There are two moments they come back to us:
-
-- **You cancel your account** — all of your cards return.
-- **You drop a location** — moving to a plan with fewer locations returns only _that_ location's cards. Cards at the locations you keep stay exactly where they are. On a paid plan the drop takes effect at the end of your current billing period, and that's when we ask for the cards; during your free trial the change is immediate.
-
-Either way, the process is the same:
-
-<Steps>
-  <Step title="We email you">
-    You get an email naming which cards are involved, with a link to request a **free prepaid Canada Post label**. Sending them back costs you nothing.
-  </Step>
-  <Step title="You have 30 days">
-    Reminders go out at 7, 21, and 28 days if we haven't heard from you.
-  </Step>
-  <Step title="Unreturned cards are billed">
-    After the 30 days, cards that haven't come back are charged at **\$20 CAD each** to your card on file.
-  </Step>
-</Steps>
+Cards and bases you buy belong to you. There is nothing to return when you cancel, seasonally pause, or move to a plan with fewer stores, and no fee for keeping them. If a kit or card arrives damaged or proves defective, contact [hello@ruffus.app](mailto:hello@ruffus.app) and we'll replace it at no cost.
 
 <Note>
-  A dropped location's cards stop working the moment that location is deactivated — a tap there fails immediately, returned or not. The return window is only about getting the physical cards back.
+  A card at a store you deactivate stops working the moment that store is deactivated.
 </Note>
-
-Two situations that look like they'd trigger a return but don't:
-
-- **A seasonal pause** — you keep every card. Pausing isn't cancelling, and no return window opens.
-- **Your free trial ending without a plan chosen** — we never auto-charge you for a subscription. Your program pauses instead, and you keep your cards. The only charges that ever reach your card on file are the per-card fees above.
 
 ## Compatibility
 

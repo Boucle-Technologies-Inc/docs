@@ -4,7 +4,7 @@ sidebarTitle: "Settings & Expiry"
 description: "How simple vs. custom settings mode changes what GET /v1/cards returns, and why inactivity expiry — Ruffus's only expiry mechanism — isn't exposed via the API today."
 ---
 
-Every merchant's program runs in one of two settings modes, set from **Dashboard → Settings → Program rules**. This page covers what that means for a client reading `pointsEnabled` and related fields from the [read endpoints](/api/read-endpoints) — and why the governed settings, including inactivity expiry, currently have no field in the API at all.
+Every merchant's program runs in one of two settings modes, set from **Dashboard → Settings → Rules**. This page covers what that means for a client reading `pointsEnabled` and related fields from the [read endpoints](/api/read-endpoints) — and why the governed settings, including inactivity expiry, currently have no field in the API at all.
 
 <Warning>
   **The public API is in private beta and not generally available during Ruffus's initial pilot.** The read endpoints this page describes return `404 not_found` for merchants who haven't been explicitly enabled for early access. See [API Overview](/api/overview) for details, or email [hello@ruffus.app](mailto:hello@ruffus.app).
@@ -12,17 +12,17 @@ Every merchant's program runs in one of two settings modes, set from **Dashboard
 
 ## Simple mode vs. custom mode
 
-By default, a merchant's program runs in **simple mode**: on Ruffus's recommended settings for stamp cooldown, PIN requirements, inactivity-expiry window, the nearby-reminder geofence, referral bonus amount, and points-earn tuning. Nothing is stored per-merchant for those fields in any meaningful sense — the merchant's own columns are ignored, and the recommended constant wins.
+By default, a merchant's program runs in **simple mode**: on Ruffus's recommended settings for stamp cooldown, inactivity-expiry window, the nearby-reminder geofence, referral bonus amount, and points-earn tuning. Nothing is stored per-merchant for those fields in any meaningful sense — the merchant's own columns are ignored, and the recommended constant wins.
 
 A merchant can switch to **custom mode** from the dashboard to take ownership of that same set of fields. The switch is reversible: reverting to simple mode does not reset the merchant's stored values, so switching back to custom later restores exactly what they had tuned.
 
 <Note>
-  `pointsEnabled`, `referralsEnabled`, `pointsPerStamp`, and `tiersEnabled` are **not** part of this governed set — whether a feature is on is the merchant's own choice in either mode, never overridden by the recommended defaults. Only _how_ an enabled feature behaves (cooldown length, expiry window, referral bonus size, per-dollar rate) is governed.
+  `pointsEnabled`, `referralsEnabled`, `pointsPerStamp`, `tiersEnabled`, and the staff PIN requirement are **not** part of this governed set — whether a feature is on is the merchant's own choice in either mode, never overridden by the recommended defaults. Only _how_ an enabled feature behaves (cooldown length, expiry window, referral bonus size, per-dollar rate) is governed.
 </Note>
 
 ### What this means for `GET /v1/cards` and `GET /v1/cards/{id}`
 
-None of the governed fields above — stamp cooldown, PIN requirements, inactivity-expiry window, the nearby-reminder geofence, referral bonus amount, or points-earn tuning — currently have a field on the card object, so simple vs. custom mode makes no observable difference in an API response today. `threshold` and `active` are plain merchant-owned values with no simple/custom resolution step. If your integration needs to know a program's cooldown window, its inactivity-expiry setting, or any other governed value, there is currently no field or webhook event for that — these remain dashboard-only.
+None of the governed fields above — stamp cooldown, inactivity-expiry window, the nearby-reminder geofence, referral bonus amount, or points-earn tuning — currently have a field on the card object, so simple vs. custom mode makes no observable difference in an API response today. `threshold` and `active` are plain merchant-owned values with no simple/custom resolution step. If your integration needs to know a program's cooldown window, its inactivity-expiry setting, or any other governed value, there is currently no field or webhook event for that — these remain dashboard-only.
 
 `pointsEnabled` is not governed, so it is always the merchant's raw stored value regardless of settings mode — no resolution step applies to it.
 

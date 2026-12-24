@@ -7,33 +7,38 @@ description: "Bring an existing customer list into Ruffus as a CSV, so your loya
 If you already keep a customer list — from a spreadsheet, an old POS export, or another loyalty tool — you can bring it into Ruffus instead of starting from an empty Customers list.
 
 <Note>
-  Import is owner-only. It's no longer its own destination — find it as an **Import** button on the [Customers](/dashboard/customers) page.
+  Import is owner-only. Open it from the **Import CSV** link on the [Customers](/dashboard/customers) page.
 </Note>
 
 ## How it works
 
 <Steps>
-  <Step title="Upload your CSV">
-    Upload your customer list — a spreadsheet export or another loyalty tool's CSV works fine.
+  <Step title="Choose your file">
+    Use a CSV with up to 5,000 customers. Each line needs a phone number or an email, and a stamp count. A blank count means 0. You can download a template to start from. In Excel, use **File**, **Save As**, then **CSV UTF-8**.
   </Step>
-  <Step title="Map your columns">
-    Pick which **location** and which **card** the imported customers should be enrolled in, then map your file's columns (identifier, stamp count, and so on) to what Ruffus expects.
+  <Step title="Check it">
+    Confirm which column identifies the customer and which one holds the stamps. If you have more than one store or card, pick where the stamps go.
+
+    Ruffus shows how many customers are ready and lists each line to fix with the reason. Those lines won't be imported.
   </Step>
-  <Step title="Preview and confirm">
-    Review the preview, then confirm — Ruffus creates the customers and their starting memberships in bulk.
+  <Step title="Import and see the result">
+    You see how many customers already have their stamps, how many are waiting, and how many lines were left out. You can download the lines left out, fix them, and import that file on its own.
   </Step>
 </Steps>
 
-<Note>
-  Not every row creates a membership right away. A row that matches an existing customer (by phone or email already in the system) is stamped immediately. A row that doesn't match anyone yet is queued instead, and only becomes a real membership if and when that person later joins your program on their own.
-
-  Queued rows are held for **one year**. If the person hasn't joined by then, the row is deleted and the stamps you imported for them are gone — they'd start from zero if they joined later. Rows that were claimed inside the year are unaffected.
-</Note>
-
 ## After importing
 
-Imported customers show up in [Customers](/dashboard/customers) like any other customer — searchable, exportable, and eligible for win-back and other automatic messages once they meet the same criteria as an organically-joined customer.
+What happens next depends on whether the person already uses Ruffus, at your business or another one.
 
-<Tip>
-  Import is a one-time head start, not an ongoing sync — there's no live connection back to your original spreadsheet or POS. If you need to bring in more customers later, check with [hello@ruffus.app](mailto:hello@ruffus.app) before re-running a file that overlaps your existing Customers list.
-</Tip>
+- **Already on Ruffus:** their stamps are on their card right away, and they appear in [Customers](/dashboard/customers). If the card is new to them and Ruffus has their email, they get a message saying you added them.
+- **Not on Ruffus yet:** their stamps wait for them. They don't appear in your Customers list until they add the imported phone number or email to their card. The Customers page shows how many are still waiting.
+
+Waiting stamps are kept for **one year** after the import. After that they are deleted, and the customer starts from zero if they join later.
+
+## Importing again
+
+<Warning>
+  Imported stamps are added to what a customer already has. Importing the full file again can give everyone their stamps a second time. Import only the lines that were left out, or only your new customers.
+</Warning>
+
+Import doesn't stay connected to your spreadsheet or POS. Changes you make there later don't reach Ruffus. If you're unsure about a file, write to [hello@ruffus.app](mailto:hello@ruffus.app) before importing it.

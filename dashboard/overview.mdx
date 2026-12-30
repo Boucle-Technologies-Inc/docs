@@ -1,86 +1,124 @@
 ---
-title: "Dashboard Overview: A Tour of Your Ruffus Nav"
+title: "Your Ruffus dashboard: Home and navigation"
 sidebarTitle: "Overview"
-description: "A tour of the Ruffus merchant dashboard — Home, Customers, My cards, Campaigns, In store, and Settings, and what each one shows you."
+description: "What each part of the Ruffus dashboard is for, and how to read Home: your to-do list, return visits, today's stamps, and customers to bring back."
 ---
 
-Everything you do to run your loyalty program happens at [app.ruffus.app](https://app.ruffus.app) — your Ruffus dashboard. This page walks through the navigation and what you'll find on the overview screen itself.
+You run your loyalty program from your Ruffus dashboard at [app.ruffus.app](https://app.ruffus.app). This page explains how to read **Home**, the first screen you see, and where to find everything else.
+
+## Reading Home
+
+Home opens on the **Overview** tab. It answers three questions, from top to bottom: what needs you now, whether customers are coming back, and who to reach out to.
+
+At the top, choose a period of **7**, **30**, or **90** days. Home starts on 30. If you have more than one store, you can also show a single store or all of them.
 
 <Note>
-  Dashboard numbers refresh about once a minute, not instantly. If a stamp was just approved at the counter, give it a moment to show up in your charts.
+  Until you have a first customer or stamp, Home shows a link to get ready for your first customer instead of a page of zeros.
 </Note>
 
-## The navigation
+### Next up
 
-The sidebar is six flat entries, no section headings: **Home**, **Customers**, **My cards**, **Campaigns**, **In store**, and **Settings**. Several of those open with a tab strip across the top rather than a further level of sidebar. Support and Billing open from your avatar in the top-right, not from the sidebar.
+A short list of what you can act on today, most urgent first:
+
+1. **Rewards waiting to be picked up**: customers who earned a reward and haven't claimed it.
+2. **Customers almost at a reward**: one or two stamps to go.
+3. **Customers who haven't been back in 30+ days**.
+4. **Setup steps you haven't finished**.
+
+Select a customer row to open that group in [Customers](/dashboard/customers). A row disappears when there is nothing left to do. When the list is empty, Home says **Nothing needs you right now**.
+
+### Return visits
+
+The large number counts visits from customers who had already been in on an earlier day. Several stamps for the same customer on the same day count as one visit. The chart compares each day with the same day in the period before.
+
+To see roughly what those visits are worth, select **Add average ticket** and enter what a customer usually spends per visit. Ruffus multiplies that amount by your return visits. The result is an estimate, not your actual sales. The option appears once you have at least one return visit in the period.
+
+### Your key figures
+
+Next to the chart, or below it on a phone:
+
+| Figure | What it tells you |
+| --- | --- |
+| **Return rate** | The share of this period's customers who came in at least twice |
+| **New customers** | Customers who joined during the period |
+| **Stamps** | Stamps given during the period |
+| **In wallets** | The share of all your customers who have your card in Apple Wallet or Google Wallet right now |
+| **Rewards** | Rewards earned, and rewards redeemed, during the period |
+
+Return rate, new customers, and stamps also show the change from the period before.
+
+### Stamps today
+
+Today's stamp count, with small bars for the last seven days. Once Ruffus has enough history, it also shows what's usual for that weekday by this time of day, so a quiet morning isn't compared with a full day.
+
+This count updates about every 30 seconds while the page is open. The other numbers can be up to a minute behind. Reload the page to refresh them.
+
+### Customers to reach out to
+
+- **Close to reward** lists customers one or two stamps from a reward. **Notify … in Wallet** sends them a message on their saved card, at most once per reward.
+- **At-risk customers** counts customers who haven't visited in 30 days or more, grouped by how long they've been away. **Send "We miss you"** sends them a win-back message. Ruffus also [sends these automatically](/dashboard/customers#win-back-emails-automatic).
+
+The number on each button is how many customers can get the message right now. It can be lower than the number in the list, because some customers haven't opted in, don't have your card in their wallet, or were messaged recently. Ruffus asks you to confirm before it sends anything.
+
+After you message customers, the at-risk section also shows how many came back within 14 days.
+
+<Note>
+  The buttons are hidden while your subscription isn't in good standing. See [Plans & Billing](/billing/plans).
+</Note>
+
+### Recent activity and busy times
+
+- **Recent activity** shows the latest first visits, return visits, new customers, and rewards given. Select **View all** to open the **Activity** tab.
+- **Busy times** shows which days and times bring in the most stamps, and names your peak. It always covers the last 90 days, whatever period you choose.
+
+Days and times on Home use Eastern Time (Montréal and Toronto).
+
+## The Activity tab
+
+**Activity** lists stamps and redeemed rewards by day. Filter it to stamps or rewards, or pick a date range to see that period's totals and export them as a CSV. Select a customer's name to open their details.
+
+## Finding your way around
+
+The menu has six entries. On a phone, open it from the menu button.
 
 <CardGroup cols={2}>
   <Card title="Home" icon="chart-line">
-    Tabs: **Overview** and **Activity**. Overview is today's activity, member stats, and program health at a glance — covered in detail below. Activity lists stamps and redeemed rewards by day. Filter it to stamps or rewards, or pick a date range to see that period's totals and export it as a CSV. Select a customer's name to open their details.
+    Your numbers and to-do list under **Overview**, and every stamp and reward under **Activity**.
   </Card>
 
-  <Card title="Customers" icon="users">
-    Your full customer list, searchable and sortable, plus a detail timeline for every customer. Renamed from "Members." The **Import** flow — bringing in an existing customer list — is a CTA on this page rather than its own destination.
+  <Card title="Customers" icon="users" href="/dashboard/customers">
+    Search and sort your customers, open one to see their history, or import an existing list.
   </Card>
 
-  <Card title="My cards" icon="layer-group">
-    Tabs: **Cards**, **Card Studio**, **Points\***, **Products\***, **Redemption items\***, **Tiers\***. Create and manage multiple loyalty cards (see [Multiple Cards](/loyalty-card/multiple-cards)), design your card's look and live-preview its wallet passes in Card Studio, and configure points and VIP tiers once those are enabled for your account (\* gated, not available during the initial pilot).
+  <Card title="My cards" icon="layer-group" href="/loyalty-card/multiple-cards">
+    Create and manage your loyalty cards under **Cards**, and design them in **Card Studio**.
   </Card>
 
-  <Card title="Campaigns" icon="megaphone">
-    Run bonus-stamp and new-member-bonus promos, and compose a wallet push. The personal note for win-back emails and the list of recent automatic sends are here too, under **Automatic reminders**. See [Campaigns & Automated Messages](/dashboard/campaigns).
+  <Card title="Campaigns" icon="megaphone" href="/dashboard/campaigns">
+    Run bonus-stamp and new-member promos, send a wallet push, and see your **Automatic reminders**.
   </Card>
 
   <Card title="In store" icon="storefront">
-    Tabs: **Stamp codes**, **NFC cards**, **Devices**, **Staff**, **Staff playbook**, **Practice**. This is where you print your counter sign (from **Devices**), manage NFC station cards, generate printable stamp codes, register counter devices, manage staff PINs and choose whether the terminal requires them, print the staff playbook, and rehearse in Practice Mode. Managers land here and see only Stamp codes, NFC cards, and Devices.
+    Everything for the counter: **Stamp codes**, **NFC cards**, **Devices** (including your counter sign), **Staff**, **Staff playbook**, and **Practice**.
   </Card>
 
-  <Card title="Settings" icon="gear">
-    Tabs: **General**, **Integrations**, **Developer\***. Your stores, stamping rules, email notifications, account details, and language live under General; the Shopify link-code form lives under Integrations; API keys and webhooks live under Developer (gated, not available during the initial pilot). See [Program Settings](/dashboard/settings).
-  </Card>
-</CardGroup>
-
-### Account menu
-
-Opened from your avatar, not the sidebar:
-
-<CardGroup cols={2}>
-  <Card title="Support" icon="headset">
-    Ask the built-in assistant, send us a problem, a question or an idea, and follow our replies, all on one page. Owner-only. See [Support](/dashboard/support).
-  </Card>
-
-  <Card title="Billing" icon="credit-card">
-    Your plan, payment method, and invoices, plus **Refer a business**.
+  <Card title="Settings" icon="gear" href="/dashboard/settings">
+    Your stores, stamping rules, Google reviews, notifications, language, and account details.
   </Card>
 </CardGroup>
 
-## What's on the overview page
+Two more pages open from your avatar at the top right:
 
-**Home**'s Overview tab is your home base. At a glance it shows:
-
-- **Stamps today** — how many stamps were approved so far today.
-- **Member stats** — your total member count and recent growth.
-- **In wallets** — how many members have the card saved to Apple Wallet or Google Wallet, split by platform, as a percentage of your total members — plus how many have since removed it.
-- **Activity feed** — a running stream of recent stamp requests and redemptions.
-- **Close to reward** — customers who are near completing their card, so you know who's about to come back for a redemption. Click through to see them as a filtered segment on [Customers](/dashboard/customers).
+- [**Support**](/dashboard/support): ask the built-in assistant, or send us a problem, a question, or an idea.
+- **Billing**: your plan, payment method, invoices, and **Refer a business**.
 
 <Note>
-  Apple Wallet removals are detected precisely, since the device tells Ruffus when a pass is unregistered. Google Wallet has no equivalent removal signal, so the "removed" count only reflects Apple.
+  Points, products, redemption items, tiers, and developer tools aren't available during the initial pilot, so you won't see them in your dashboard.
 </Note>
 
-Scroll further and the detailed view adds:
+## Owner and manager access
 
-- A **7-day chart** of stamp activity.
-- A **period chart** you can switch between 7, 30, and 90-day windows.
-- A **busy times heatmap** — stamp activity by day of week and daypart (morning, lunch, afternoon, evening, night) over the last 90 days, with a "Peak: `day` `time`" chip calling out your busiest slot (for example, "Peak: Saturday 2 PM"). Times are shown in America/Toronto time.
-- **Program health** — a summary of how your loyalty program is trending.
-- **At-risk members** — customers whose visit pattern suggests they're drifting away, which is also what feeds the automatic win-back emails (see [Customers](/dashboard/customers)). Click through to see them as a filtered segment.
+- **Owners** can open everything on this page.
+- **Managers** can open only **In store**, and only its **Stamp codes**, **NFC cards**, and **Devices** tabs. They can't see Home, customers, campaigns, billing, or settings.
 
-## Owner vs. manager access
-
-Ruffus has two dashboard roles:
-
-- **Owner** — full access to every destination listed above.
-- **Manager** — limited to **In store**, and only its Stamp codes, NFC cards, and Devices tabs. Managers run the floor; they don't see billing, customers, campaigns, or program-wide settings — and not the Staff, Staff playbook, or Practice tabs within In store either.
-
-Staff working the counter itself don't get dashboard accounts at all — they use a 6-digit PIN, set up by the owner from **In store → Staff**. See [Customers](/dashboard/customers) for more on staff access.
+Counter staff don't need a dashboard account. They use a 6-digit PIN that the owner creates in **In store → Staff**.

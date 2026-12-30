@@ -1,7 +1,7 @@
 ---
 title: "Customizing Your Loyalty Card: Logo, Colours, Stamps, and Rewards"
 sidebarTitle: "Customization"
-description: "Use Card Studio to brand your loyalty card — card style, logo, colours, card image, stamp shape and icon, progress display, stamp count, reward label in French, English, and Spanish, and the reward type that sets the message after each stamp."
+description: "Use Card Studio to brand your loyalty card — look, logo, colours, cover photo, stamp shape and icon, progress display, stamp count, reward label in French, English, and Spanish, and the reward type that sets the message after each stamp."
 ---
 
 Every loyalty card in Ruffus is designed in **Card Studio**, found at **My cards → Card Studio**. This is where you control how your card looks and how many stamps it takes to earn a reward. Changes are owner-only and apply immediately — no publishing step, no waiting.
@@ -17,28 +17,32 @@ On a phone, the studio opens in a **Simple** view: one preview pinned at the top
 ## What you can customize
 
 <CardGroup cols={2}>
-  <Card title="Card style" icon="wand-magic-sparkles">
-    Choose how the whole card is painted: **Gradient**, **Foil**, **Photo**, or **Solid**. See [Card style](#card-style) below.
+  <Card title="Presets" icon="swatchbook">
+    Start from a ready-made design. A preset sets the card colour, stamp colour, stamp shape, and fill in one go. Change anything you like afterwards.
+  </Card>
+
+  <Card title="Look" icon="wand-magic-sparkles">
+    Choose how the newest Apple Wallet pass shows progress: **Ring** or **Tonal**. See [Look](#look) below.
   </Card>
 
   <Card title="Logo" icon="image">
-    Upload your business logo. It appears at the top of the customer card, on your counter sign, and inside the Apple and Google Wallet passes.
+    Upload your business logo as a JPG, PNG, or WebP, 2 MB maximum. It appears at the top of the customer card and inside the Apple and Google Wallet passes.
   </Card>
 
-  <Card title="Brand colour" icon="palette">
-    Pick a brand colour — it becomes the card's face colour and carries through your counter sign and the wallet pass accents. Light or dark, text and stamps adjust automatically to stay readable.
+  <Card title="Colours" icon="palette">
+    Pick a background colour for the card and an accent colour for the stamps. Text adjusts automatically to stay readable. If your accent is too close to the background, the studio suggests a version that shows up.
   </Card>
 
-  <Card title="Card image" icon="panorama">
-    Add a background image for the card — a shot of your space, your product, or anything that reflects your brand. It carries into the Apple Wallet and Google Wallet passes too.
+  <Card title="Cover" icon="panorama">
+    Add a photo behind the card: your space, your product, or anything that reflects your brand. See [Cover photo](#cover-photo) below.
   </Card>
 
   <Card title="Stamp shape" icon="shapes">
     Choose the shape each stamp is drawn in: circle, square, triangle, diamond, star, hexagon, or heart.
   </Card>
 
-  <Card title="Stamp fill" icon="brush">
-    Set the fill style, icon, and colour used for earned stamps so they match your brand at a glance.
+  <Card title="Stamp style" icon="brush">
+    Show earned stamps as a plain **circle**, a **check**, or an **icon** you pick from the list.
   </Card>
 
   <Card title="Progress display" icon="chart-simple">
@@ -51,56 +55,42 @@ On a phone, the studio opens in a **Simple** view: one preview pinned at the top
 </CardGroup>
 
 <Note>
-  Fill style and icon only apply to **circle** stamps. Pick any other shape — square, triangle, diamond, star, hexagon, or heart — and earned stamps always render as a plain solid fill in your stamp colour, regardless of the fill style or icon you've chosen. If you want a checkmark or an icon on your earned stamps, keep the stamp shape set to circle.
+  A check or an icon only shows inside a **circle**. Every other shape is filled with your stamp colour. If you pick another shape, the stamp style goes back to plain.
 </Note>
 
-## Card style
+## Look
 
-**Card style** decides how the whole card is painted. It's the first choice worth making, because the rest of the settings sit on top of it.
+The **look** shapes the Apple Wallet pass on iOS 27 and later. Open **Look** in Card Studio to choose one:
 
-<CardGroup cols={2}>
-  <Card title="Gradient" icon="circle-half-stroke">
-    The default. Your brand colour is deepened into a gradient, and earned stamps are struck like small metal coins pressed into the card.
-  </Card>
+- **Ring**: every stamp lights a segment around the QR code.
+- **Tonal**: one big number that grows with each visit.
 
-  <Card title="Foil" icon="gem">
-    A deep ink card with your colour struck into it as metal. The card itself stays dark; your brand shows up in the stamps and the lettering rather than in the background.
-  </Card>
+The customer card, the older iPhone pass, and the Google Wallet pass keep their own layout. Apple picks which version each iPhone shows, so your customers may see either one. Card Studio previews both.
 
-  <Card title="Photo" icon="camera">
-    Your own photo, with the card's details on a frosted glass panel over it. No photo yet? The card shows a slow drift of colour drawn from your brand colour instead.
-  </Card>
+## Cover photo
 
-  <Card title="Solid" icon="square">
-    One flat colour, edge to edge. The simplest option, and the one to pick if you want nothing competing with your logo.
-  </Card>
-</CardGroup>
+Open **Cover** in Card Studio and upload a JPG, PNG, or WebP, 2 MB maximum. A photo at least 1200 px wide looks best.
 
-<Tip>
-  **Photo** works best with a wide shot that has some empty space in the upper half — the panel covers the bottom of the card, and your business name sits over the top. A busy photo still reads fine: Ruffus measures your image and adjusts the panel and the text so they stay legible on it, whether the photo is dark or pale.
-</Tip>
+Once a photo is there, choose how it shows:
 
-Your brand colour still matters on every style — it just does a different job in each. On **Gradient** it becomes the card face. On **Foil** it becomes the metal, and the card behind it stays dark. On **Photo** it colours the drift behind the photo. On **Solid** it is the card.
+- **Full card**: the photo fills the card your customer opens and the whole iOS 27 pass.
+- **Pattern**: the card keeps its usual background, without the photo.
 
-Card style carries into the wallet passes as well as the card. **Gradient** and **Foil** paint their stamps as the same struck material the card shows, and the pass takes its background colour from the style rather than from your raw brand colour. **Photo** puts your image on the pass and colours the pass to match it. **Solid** looks the same in a wallet as it always has.
-
-<Tip>
-  **Foil** is the one style that works with any brand colour, including very dark ones. A near-black brand would make a dim gradient card, but as metal it reads as warm gold — Ruffus brightens the colour to metal while keeping its hue, so the stamps still catch the light against the dark card.
-</Tip>
+The older iPhone pass and the Google Wallet pass stay one flat colour either way.
 
 ## Progress display
 
 By default a card shows one stamp per visit, in the shape you chose. Switching to a **progress bar** replaces the grid with a single bar that fills as customers earn.
 
-A bar suits high targets — a card that takes twenty visits shows twenty small stamps, which get hard to read on a phone. It also suits goals that never divided cleanly into stamps in the first place.
+A bar suits high targets — a card with twelve stamps shows twelve small shapes, which get harder to read on a phone. It also suits goals that never divided cleanly into stamps in the first place.
 
 <Note>
-  Stamp shape, fill style, and icon apply to the stamp grid only. Choose the progress bar and those controls are hidden, because there are no individual stamps left to mark.
+  Stamp shape, stamp style, and icon apply to the stamp grid only. Choose the progress bar and those controls are hidden, because there are no individual stamps left to mark.
 </Note>
 
 ## Reward label in three languages
 
-Ruffus is trilingual by default. When you set your reward — for example "Free coffee" — you write it once for each of French, English, and Spanish. Ruffus shows the customer the version that matches their chosen language automatically, on the card, in wallet passes, and in emails.
+Ruffus is trilingual by default. When you set your reward — for example "Free coffee" — you write it in French and English, and you can add Spanish. Ruffus shows the customer the version that matches their chosen language, on the card, in wallet passes, and in emails. If you skip Spanish, those customers see the English version.
 
 <Tip>
   Keep the reward label short and concrete. "Café gratuit," "Free coffee," and "Café gratis" all read cleanly on a small stamp card — long descriptions get cut off on some phone screens.
@@ -139,7 +129,6 @@ As soon as you save a change in Card Studio, it takes effect for every customer:
 
 - The customer-facing card updates the next time it loads.
 - Apple Wallet and Google Wallet passes already on customers' phones refresh automatically to reflect the new design.
-- Your counter sign reflects the new branding the next time you download it.
 
 ## Changing your stamp count
 
@@ -154,6 +143,6 @@ You can raise or lower the number of stamps required for a reward at any time. T
 
 ## Running more than one card
 
-Ruffus supports multiple loyalty cards side by side — each with its own name, stamp count, and reward label — managed from **My cards**. Your Card Studio branding (logo, colours, stamp style) is shared across all of them. See [Multiple Cards](/loyalty-card/multiple-cards) for how caps, enrollment, and stamping work.
+Ruffus supports multiple loyalty cards side by side — each with its own name, stamp count, and reward label — managed from **My cards**. Each card also has its own design. When you save one in Card Studio, Ruffus offers to copy its look to your other cards. See [Multiple Cards](/loyalty-card/multiple-cards) for how caps, enrollment, and stamping work.
 
 For a limited-time promotion, such as bonus stamps for new members or double stamps at a specific location, you don't need a separate card — use **Campaigns**, which can be scoped by location, date range, and card.
